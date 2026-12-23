@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "nuclearwinter",
+  "version": "${version}",
+  "name": "Nuclear Winter",
+  "description": "Bunkerbau und Überleben in einer zerstörten Welt.",
+  "license": "All-Rights-Reserved",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "de.nuclearwinter.NuclearWinter"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.4",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}

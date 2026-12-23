@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    "minecraft:iron_ingot",
+    "minecraft:iron_nugget"
+  ],
+  "result": {
+    "id": "nuclearwinter:exhaust_pipe",
+    "count": 8
+  }
+}

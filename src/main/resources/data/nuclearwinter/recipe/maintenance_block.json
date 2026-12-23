@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    "nuclearwinter:conduit_combined",
+    "minecraft:iron_trapdoor"
+  ],
+  "result": {
+    "id": "nuclearwinter:maintenance_block",
+    "count": 1
+  }
+}

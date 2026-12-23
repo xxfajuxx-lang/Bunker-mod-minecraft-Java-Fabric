@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    "nuclearwinter:bunker",
+    "nuclearwinter:exhaust_pipe"
+  ],
+  "result": {
+    "id": "nuclearwinter:conduit_exhaust",
+    "count": 1
+  }
+}

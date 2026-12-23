@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    "nuclearwinter:bunker",
+    "nuclearwinter:oxygen_pipe"
+  ],
+  "result": {
+    "id": "nuclearwinter:conduit_oxygen",
+    "count": 1
+  }
+}

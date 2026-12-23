@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    "minecraft:iron_ingot",
+    "minecraft:glass"
+  ],
+  "result": {
+    "id": "nuclearwinter:oxygen_pipe",
+    "count": 8
+  }
+}

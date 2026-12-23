@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    "nuclearwinter:bunker",
+    "nuclearwinter:bunker",
+    "nuclearwinter:bunker",
+    "nuclearwinter:bunker",
+    "minecraft:iron_ingot"
+  ],
+  "result": {
+    "id": "nuclearwinter:bunker_metal",
+    "count": 4
+  }
+}

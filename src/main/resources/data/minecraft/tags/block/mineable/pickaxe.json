@@ -1,0 +1,22 @@
+{
+  "values": [
+    "nuclearwinter:bunker_white",
+    "nuclearwinter:bunker",
+    "nuclearwinter:bunker_black",
+    "nuclearwinter:bunker_metal",
+    "nuclearwinter:bunker_warning",
+    "nuclearwinter:conduit_power",
+    "nuclearwinter:conduit_fluid",
+    "nuclearwinter:conduit_oxygen",
+    "nuclearwinter:conduit_water",
+    "nuclearwinter:conduit_exhaust",
+    "nuclearwinter:conduit_combined",
+    "nuclearwinter:connector_block",
+    "nuclearwinter:maintenance_block",
+    "nuclearwinter:power_pipe",
+    "nuclearwinter:oxygen_pipe",
+    "nuclearwinter:water_pipe",
+    "nuclearwinter:exhaust_pipe",
+    "nuclearwinter:fluid_pipe"
+  ]
+}

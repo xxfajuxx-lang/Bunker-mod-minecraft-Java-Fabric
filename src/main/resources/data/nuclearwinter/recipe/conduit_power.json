@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    "nuclearwinter:bunker",
+    "nuclearwinter:power_pipe"
+  ],
+  "result": {
+    "id": "nuclearwinter:conduit_power",
+    "count": 1
+  }
+}
